@@ -1,0 +1,19 @@
+name = "edge-portfolio-app"
+main = "src/index.ts"
+compatibility_date = "2026-02-11"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = "./client/dist"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "edge-portfolio-db"
+database_id = "REPLACE_WITH_REAL_D1_ID"
+
+[vars]
+TURNSTILE_VERIFY_URL = "https://challenges.cloudflare.com/turnstile/v0/siteverify"
+
+# Add TURNSTILE_SECRET_KEY as a secret:
+# wrangler secret put TURNSTILE_SECRET_KEY
